@@ -409,6 +409,41 @@ const documents =
             keywords: "Shakra_virachitham_laghu_kumaara_stotram",
             file: categoryFolders.G + "Shakra_virachitham_laghu_kumaara_stotram.pdf",
         },
+        {
+            id: "G009",
+            label: "Pazhani_sthitha_subramanya_dhyana_shlokam",
+            description: "Pazhani_sthitha_subramanya_dhyana_shlokam",
+            keywords: "Pazhani_sthitha_subramanya_dhyana_shlokam",
+            file: categoryFolders.G + "Pazhani_sthitha_subramanya_dhyana_shlokam.pdf",
+        },
+        {
+            id: "G010",
+            label: "Subrahmanya_panchadashaakshara_mantraha",
+            description: "Subrahmanya_panchadashaakshara_mantraha",
+            keywords: "Subrahmanya_panchadashaakshara_mantraha",
+            file: categoryFolders.G + "Subrahmanya_panchadashaakshara_mantraha.pdf",
+        },
+        {
+            id: "G011",
+            label: "Subrahmanya_pooja_kalpaha",
+            description: "Subrahmanya_pooja_kalpaha",
+            keywords: "Subrahmanya_pooja_kalpaha",
+            file: categoryFolders.G + "Subrahmanya_pooja_kalpaha.pdf",
+        },
+        {
+            id: "G012",
+            label: "Subramanya_dhyanam",
+            description: "Subramanya_dhyanam",
+            keywords: "Subramanya_dhyanam",
+            file: categoryFolders.G + "Subramanya_dhyanam.pdf",
+        },
+        {
+            id: "G013",
+            label: "Subramanya_dwadasha_akshara_mantraha",
+            description: "Subramanya_dwadasha_akshara_mantraha",
+            keywords: "Subramanya_dwadasha_akshara_mantraha",
+            file: categoryFolders.G + "Subramanya_dwadasha_akshara_mantraha.pdf",
+        },
     ],
     H:
     [
