@@ -472,6 +472,48 @@ const documents =
             keywords: "Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam",
             file: categoryFolders.G + "Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam.pdf",
         },
+        {
+            id: "G018",
+            label: "Kaarthikeya_ashtakam",
+            description: "Kaarthikeya_ashtakam",
+            keywords: "Kaarthikeya_ashtakam",
+            file: categoryFolders.G + "Kaarthikeya_ashtakam.pdf",
+        },
+        {
+            id: "G019",
+            label: "Kaarthikeya_ashtothara_shata_naama_stotram",
+            description: "Kaarthikeya_ashtothara_shata_naama_stotram",
+            keywords: "Kaarthikeya_ashtothara_shata_naama_stotram",
+            file: categoryFolders.G + "Kaarthikeya_ashtothara_shata_naama_stotram.pdf",
+        },
+        {
+            id: "G020",
+            label: "Kumaara_sahasra_naama_stotram",
+            description: "Kumaara_sahasra_naama_stotram",
+            keywords: "Kumaara_sahasra_naama_stotram",
+            file: categoryFolders.G + "Kumaara_sahasra_naama_stotram.pdf",
+        },
+        {
+            id: "G021",
+            label: "Kumaara_sahasra_naamaavalihi",
+            description: "Kumaara_sahasra_naamaavalihi",
+            keywords: "Kumaara_sahasra_naamaavalihi",
+            file: categoryFolders.G + "Kumaara_sahasra_naamaavalihi.pdf",
+        },
+        {
+            id: "G022",
+            label: "Kumaara_trishathi_shatrunjaya_trishathi_naamaavalihi",
+            description: "Kumaara_trishathi_shatrunjaya_trishathi_naamaavalihi",
+            keywords: "Kumaara_trishathi_shatrunjaya_trishathi_naamaavalihi",
+            file: categoryFolders.G + "Kumaara_trishathi_shatrunjaya_trishathi_naamaavalihi.pdf",
+        },
+        {
+            id: "G023",
+            label: "SharavanaBhava_maanasa_pooja_stotram_sringeri_guru",
+            description: "SharavanaBhava_maanasa_pooja_stotram_sringeri_guru",
+            keywords: "SharavanaBhava_maanasa_pooja_stotram_sringeri_guru",
+            file: categoryFolders.G + "SharavanaBhava_maanasa_pooja_stotram_sringeri_guru.pdf",
+        },
     ],
     H:
     [

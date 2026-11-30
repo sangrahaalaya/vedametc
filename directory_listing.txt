@@ -678,17 +678,16 @@ fonts/
 configuration_doc.xlsx
 convert_text_to_pdf.py
 create_jscpy.py
-Dandapaani_pancharatnam_sringeri_guru.pdf
-directory_listing _has additional_docs_needed.txt
 directory_listing.py
 directory_listing.txt
 docs.js
-docs_A.js
 docs_all.js
 index.txt
-Kumaara_bhujanga_prayaatha_stotram.pdf
-Kumaara_mangala_stotram.pdf
-Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam.pdf
+Kaarthikeya_ashtakam.pdf
+Kaarthikeya_ashtothara_shata_naama_stotram.pdf
+Kumaara_sahasra_naama_stotram.pdf
+Kumaara_sahasra_naamaavalihi.pdf
+Kumaara_trishathi_shatrunjaya_trishathi_naamaavalihi.pdf
+SharavanaBhava_maanasa_pooja_stotram_sringeri_guru.pdf
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
 temp.txt
-temp_used_for_temp_updates_to_code_doc.txt
