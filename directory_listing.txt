@@ -71,13 +71,17 @@ Category F folder Shri Mahasaraswathi/
 Category G folder Shri Subramanya:Murugan/
     .DS_Store
     Baahuleya_stavam_shri_neelakunta_theertha_swami_virachitham.pdf
+    Dandapaani_pancharatnam_sringeri_guru.pdf
     Devasenaa_sahasranaama_stotram_and_naamaavalihi.pdf
     Kaarthikeya_karaavalamba_stotram.pdf
     Kaarthikeya_shata_ashtanaama_stotram_and_Naamaavalihi.pdf
     Kaarthikeya_stotra_kadambam_by_Sringeri_guru.pdf
+    Kumaara_bhujanga_prayaatha_stotram.pdf
+    Kumaara_mangala_stotram.pdf
     Muruga_ashtakam.pdf
     Pazhani_sthitha_subramanya_dhyana_shlokam.pdf
     Shakra_virachitham_laghu_kumaara_stotram.pdf
+    Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam.pdf
     Subrahmanya_ashtottaram.pdf
     Subrahmanya_panchadashaakshara_mantraha.pdf
     Subrahmanya_pooja_kalpaha.pdf
@@ -674,6 +678,7 @@ fonts/
 configuration_doc.xlsx
 convert_text_to_pdf.py
 create_jscpy.py
+Dandapaani_pancharatnam_sringeri_guru.pdf
 directory_listing _has additional_docs_needed.txt
 directory_listing.py
 directory_listing.txt
@@ -681,14 +686,9 @@ docs.js
 docs_A.js
 docs_all.js
 index.txt
-Pazhani_sthitha_subramanya_dhyana_shlokam.pdf
+Kumaara_bhujanga_prayaatha_stotram.pdf
+Kumaara_mangala_stotram.pdf
+Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam.pdf
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
-Subrahmanya_panchadashaakshara_mantraha.pdf
-Subrahmanya_pooja_kalpaha.pdf
-Subramanya_dhyanam.pdf
-Subramanya_dwadasha_akshara_mantraha.pdf
-temp copy 2.txt
-temp copy 3.txt
-temp copy 4.txt
 temp.txt
 temp_used_for_temp_updates_to_code_doc.txt

@@ -444,6 +444,34 @@ const documents =
             keywords: "Subramanya_dwadasha_akshara_mantraha",
             file: categoryFolders.G + "Subramanya_dwadasha_akshara_mantraha.pdf",
         },
+        {
+            id: "G014",
+            label: "Dandapaani_pancharatnam_sringeri_guru",
+            description: "Dandapaani_pancharatnam_sringeri_guru",
+            keywords: "Dandapaani_pancharatnam_sringeri_guru",
+            file: categoryFolders.G + "Dandapaani_pancharatnam_sringeri_guru.pdf",
+        },
+        {
+            id: "G015",
+            label: "Kumaara_bhujanga_prayaatha_stotram",
+            description: "Kumaara_bhujanga_prayaatha_stotram",
+            keywords: "Kumaara_bhujanga_prayaatha_stotram",
+            file: categoryFolders.G + "Kumaara_bhujanga_prayaatha_stotram.pdf",
+        },
+        {
+            id: "G016",
+            label: "Kumaara_mangala_stotram",
+            description: "Kumaara_mangala_stotram",
+            keywords: "Kumaara_mangala_stotram",
+            file: categoryFolders.G + "Kumaara_mangala_stotram.pdf",
+        },
+        {
+            id: "G017",
+            label: "Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam",
+            description: "Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam",
+            keywords: "Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam",
+            file: categoryFolders.G + "Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam.pdf",
+        },
     ],
     H:
     [
