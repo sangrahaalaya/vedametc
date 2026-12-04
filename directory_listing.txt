@@ -73,14 +73,20 @@ Category G folder Shri Subramanya:Murugan/
     Baahuleya_stavam_shri_neelakunta_theertha_swami_virachitham.pdf
     Dandapaani_pancharatnam_sringeri_guru.pdf
     Devasenaa_sahasranaama_stotram_and_naamaavalihi.pdf
+    Kaarthikeya_ashtakam.pdf
+    Kaarthikeya_ashtothara_shata_naama_stotram.pdf
     Kaarthikeya_karaavalamba_stotram.pdf
     Kaarthikeya_shata_ashtanaama_stotram_and_Naamaavalihi.pdf
     Kaarthikeya_stotra_kadambam_by_Sringeri_guru.pdf
     Kumaara_bhujanga_prayaatha_stotram.pdf
     Kumaara_mangala_stotram.pdf
+    Kumaara_sahasra_naama_stotram.pdf
+    Kumaara_sahasra_naamaavalihi.pdf
+    Kumaara_trishathi_shatrunjaya_trishathi_naamaavalihi.pdf
     Muruga_ashtakam.pdf
     Pazhani_sthitha_subramanya_dhyana_shlokam.pdf
     Shakra_virachitham_laghu_kumaara_stotram.pdf
+    SharavanaBhava_maanasa_pooja_stotram_sringeri_guru.pdf
     Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam.pdf
     Subrahmanya_ashtottaram.pdf
     Subrahmanya_panchadashaakshara_mantraha.pdf
@@ -683,11 +689,10 @@ directory_listing.txt
 docs.js
 docs_all.js
 index.txt
-Kaarthikeya_ashtakam.pdf
-Kaarthikeya_ashtothara_shata_naama_stotram.pdf
-Kumaara_sahasra_naama_stotram.pdf
-Kumaara_sahasra_naamaavalihi.pdf
-Kumaara_trishathi_shatrunjaya_trishathi_naamaavalihi.pdf
-SharavanaBhava_maanasa_pooja_stotram_sringeri_guru.pdf
+Kumaara_tantram.pdf
+Shadaanana_ashtakam.pdf
+Shanmukha_dhyanam.pdf
+Shanmukha_Eshaana_mukha_sahasranaamaavalihi.pdf
+Shanmukha_tatpurusha_mukha_sahasranaamaavalihi.pdf
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
 temp.txt

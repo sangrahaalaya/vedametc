@@ -514,6 +514,41 @@ const documents =
             keywords: "SharavanaBhava_maanasa_pooja_stotram_sringeri_guru",
             file: categoryFolders.G + "SharavanaBhava_maanasa_pooja_stotram_sringeri_guru.pdf",
         },
+        {
+            id: "G024",
+            label: "Kumaara_tantram",
+            description: "Kumaara_tantram",
+            keywords: "Kumaara_tantram",
+            file: categoryFolders.G + "Kumaara_tantram.pdf",
+        },
+        {
+            id: "G025",
+            label: "Shadaanana_ashtakam",
+            description: "Shadaanana_ashtakam",
+            keywords: "Shadaanana_ashtakam",
+            file: categoryFolders.G + "Shadaanana_ashtakam.pdf",
+        },
+        {
+            id: "G026",
+            label: "Shanmukha_dhyanam",
+            description: "Shanmukha_dhyanam",
+            keywords: "Shanmukha_dhyanam",
+            file: categoryFolders.G + "Shanmukha_dhyanam.pdf",
+        },
+        {
+            id: "G027",
+            label: "Shanmukha_Eshaana_mukha_sahasranaamaavalihi",
+            description: "Shanmukha_Eshaana_mukha_sahasranaamaavalihi",
+            keywords: "Shanmukha_Eshaana_mukha_sahasranaamaavalihi",
+            file: categoryFolders.G + "Shanmukha_Eshaana_mukha_sahasranaamaavalihi.pdf",
+        },
+        {
+            id: "G028",
+            label: "Shanmukha_tatpurusha_mukha_sahasranaamaavalihi",
+            description: "Shanmukha_tatpurusha_mukha_sahasranaamaavalihi",
+            keywords: "Shanmukha_tatpurusha_mukha_sahasranaamaavalihi",
+            file: categoryFolders.G + "Shanmukha_tatpurusha_mukha_sahasranaamaavalihi.pdf",
+        },
     ],
     H:
     [
