@@ -82,10 +82,15 @@ Category G folder Shri Subramanya:Murugan/
     Kumaara_mangala_stotram.pdf
     Kumaara_sahasra_naama_stotram.pdf
     Kumaara_sahasra_naamaavalihi.pdf
+    Kumaara_tantram.pdf
     Kumaara_trishathi_shatrunjaya_trishathi_naamaavalihi.pdf
     Muruga_ashtakam.pdf
     Pazhani_sthitha_subramanya_dhyana_shlokam.pdf
+    Shadaanana_ashtakam.pdf
     Shakra_virachitham_laghu_kumaara_stotram.pdf
+    Shanmukha_dhyanam.pdf
+    Shanmukha_Eshaana_mukha_sahasranaamaavalihi.pdf
+    Shanmukha_tatpurusha_mukha_sahasranaamaavalihi.pdf
     SharavanaBhava_maanasa_pooja_stotram_sringeri_guru.pdf
     Skanda_sapthashathi_uttaraangapooja_antargatha_jayaadhi_homam.pdf
     Subrahmanya_ashtottaram.pdf
@@ -179,6 +184,7 @@ Category N folder Om Namah Shivaaya/
     Rubhu_proktha_Atma_aananda_nirupanam.pdf
     Rubhu_proktha_Atma_vaibhava_nirupanam.pdf
     Rubhu_proktha_Atmagynaana_nirupanam.pdf
+    Sahasra_Linga_archana_pooja_vidhaanam.pdf
     Shiva_proktham_Arunaachala_kshetra_varnanam.pdf
     Shri_Agastesha_lingaashtakam.pdf
     Shri_Aghoramoorthy_kavacham.pdf
@@ -689,10 +695,6 @@ directory_listing.txt
 docs.js
 docs_all.js
 index.txt
-Kumaara_tantram.pdf
-Shadaanana_ashtakam.pdf
-Shanmukha_dhyanam.pdf
-Shanmukha_Eshaana_mukha_sahasranaamaavalihi.pdf
-Shanmukha_tatpurusha_mukha_sahasranaamaavalihi.pdf
+Sahasra_Linga_archana_pooja_vidhaanam.pdf
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
 temp.txt

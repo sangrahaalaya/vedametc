@@ -1144,6 +1144,13 @@ const documents =
             keywords: "Shiva_proktham_Arunaachala_kshetra_varnanam",
             file: categoryFolders.N + "Shiva_proktham_Arunaachala_kshetra_varnanam.pdf",
         },
+        {
+            id: "N035",
+            label: "Sahasra_Linga_archana_pooja_vidhaanam",
+            description: "Sahasra_Linga_archana_pooja_vidhaanam",
+            keywords: "Sahasra_Linga_archana_pooja_vidhaanam",
+            file: categoryFolders.N + "Sahasra_Linga_archana_pooja_vidhaanam.pdf",
+        },
     ],
     O:
     [
