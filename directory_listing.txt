@@ -695,6 +695,6 @@ directory_listing.txt
 docs.js
 docs_all.js
 index.txt
-Sahasra_Linga_archana_pooja_vidhaanam.pdf
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
 temp.txt
+Vilva_ashtotthara_shata_naama_stotram.pdf

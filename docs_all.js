@@ -1151,6 +1151,13 @@ const documents =
             keywords: "Sahasra_Linga_archana_pooja_vidhaanam",
             file: categoryFolders.N + "Sahasra_Linga_archana_pooja_vidhaanam.pdf",
         },
+        {
+            id: "N036",
+            label: "Vilva_ashtotthara_shata_naama_stotram",
+            description: "Vilva_ashtotthara_shata_naama_stotram",
+            keywords: "Vilva_ashtotthara_shata_naama_stotram",
+            file: categoryFolders.N + "Vilva_ashtotthara_shata_naama_stotram.pdf",
+        },
     ],
     O:
     [
