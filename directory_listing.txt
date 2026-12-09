@@ -175,6 +175,8 @@ Category N folder Om Namah Shivaaya/
     Atma_Eshwara_tatwa_pancharatnam.pdf
     Atma_shatkam_Nirvaana_shatkam_shankaracharya.pdf
     Atmaa_veereshwar_stotram.pdf
+    Dakshinaamoorthy_stotram_5_versions.pdf
+    Dakshinamoorthy_ashtakam_3_versions.pdf
     Eshwara_proktham_ashta_shashti_naama_shiva_stotram.pdf
     Gauri_krutaa_ambikesha_shiva_stuti.pdf
     Maheshwaraproktha_Ujjayini_Mahaakaalamahima.pdf
@@ -193,6 +195,7 @@ Category N folder Om Namah Shivaaya/
     Shrimad_anaadhi_kalpeshwara_stotram.pdf
     Shrimad_anaadhi_siddha_linga_stavam.pdf
     Shrimad_anaahateshwara_sammohana_kavacham.pdf
+    Vilva_ashtotthara_shata_naama_stotram.pdf
 Category O folder Shri Rama/
     .DS_Store
     Rama_chaalisa.pdf
@@ -690,11 +693,15 @@ fonts/
 configuration_doc.xlsx
 convert_text_to_pdf.py
 create_jscpy.py
+Dakshinaamoorthy_stotram_5_versions.pdf
+Dakshinamoorthy_ashtakam_3_versions.pdf
 directory_listing.py
 directory_listing.txt
 docs.js
 docs_all.js
 index.txt
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
+temp copy 4.txt
+temp copy 5.txt
+temp copy.txt
 temp.txt
-Vilva_ashtotthara_shata_naama_stotram.pdf

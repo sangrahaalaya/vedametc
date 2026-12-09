@@ -1158,6 +1158,20 @@ const documents =
             keywords: "Vilva_ashtotthara_shata_naama_stotram",
             file: categoryFolders.N + "Vilva_ashtotthara_shata_naama_stotram.pdf",
         },
+        {
+            id: "N037",
+            label: "Dakshinaamoorthy_stotram_5_versions",
+            description: "Dakshinaamoorthy_stotram_5_versions",
+            keywords: "Dakshinaamoorthy_stotram_5_versions",
+            file: categoryFolders.N + "Dakshinaamoorthy_stotram_5_versions.pdf",
+        },
+        {
+            id: "N038",
+            label: "Dakshinamoorthy_ashtakam_3_versions",
+            description: "Dakshinamoorthy_ashtakam_3_versions",
+            keywords: "Dakshinamoorthy_ashtakam_3_versions",
+            file: categoryFolders.N + "Dakshinamoorthy_ashtakam_3_versions.pdf",
+        },
     ],
     O:
     [
