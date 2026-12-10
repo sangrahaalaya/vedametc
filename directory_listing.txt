@@ -175,6 +175,7 @@ Category N folder Om Namah Shivaaya/
     Atma_Eshwara_tatwa_pancharatnam.pdf
     Atma_shatkam_Nirvaana_shatkam_shankaracharya.pdf
     Atmaa_veereshwar_stotram.pdf
+    Chandrashekhara_ashtakam.pdf
     Dakshinaamoorthy_stotram_5_versions.pdf
     Dakshinamoorthy_ashtakam_3_versions.pdf
     Eshwara_proktham_ashta_shashti_naama_shiva_stotram.pdf
@@ -189,6 +190,7 @@ Category N folder Om Namah Shivaaya/
     Rubhu_proktha_Atma_vaibhava_nirupanam.pdf
     Rubhu_proktha_Atmagynaana_nirupanam.pdf
     Sahasra_Linga_archana_pooja_vidhaanam.pdf
+    Shiva_panchaakshara_nakshatramaalaa_stotram.pdf
     Shiva_proktham_Arunaachala_kshetra_varnanam.pdf
     Shri_Agastesha_lingaashtakam.pdf
     Shri_Aghoramoorthy_kavacham.pdf
@@ -197,7 +199,9 @@ Category N folder Om Namah Shivaaya/
     Shrimad_anaadhi_kalpeshwara_stotram.pdf
     Shrimad_anaadhi_siddha_linga_stavam.pdf
     Shrimad_anaahateshwara_sammohana_kavacham.pdf
+    Vaidyanaatha_ashtakam.pdf
     Vilva_ashtotthara_shata_naama_stotram.pdf
+    Vishwanaatha_ashtakam.pdf
 Category O folder Shri Rama/
     .DS_Store
     Rama_chaalisa.pdf
@@ -692,7 +696,6 @@ fonts/
     NotoSansTamil-Regular.ttf
     NotoSansTelugu-Regular.ttf
 .DS_Store
-Chandrashekhara_ashtakam.pdf
 configuration_doc.xlsx
 convert_text_to_pdf.py
 create_jscpy.py
@@ -700,11 +703,8 @@ directory_listing.py
 directory_listing.txt
 docs.js
 docs_all.js
+Dwadasha_jyothirlingaani_naamaani.pdf
 index.txt
-Shiva_panchaakshara_nakshatramaalaa_stotram.pdf
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
-temp copy 5.txt
 temp copy 6.txt
 temp.txt
-Vaidyanatha_ashtakam.pdf
-Vishwanatha_ashtakam.pdf
