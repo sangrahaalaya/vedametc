@@ -1172,6 +1172,20 @@ const documents =
             keywords: "Dakshinamoorthy_ashtakam_3_versions",
             file: categoryFolders.N + "Dakshinamoorthy_ashtakam_3_versions.pdf",
         },
+        {
+            id: "N039",
+            label: "Kailaasa_darshanam_5_versions",
+            description: "Kailaasa_darshanam_5_versions",
+            keywords: "Kailaasa_darshanam_5_versions",
+            file: categoryFolders.N + "Kailaasa_darshanam_5_versions.pdf",
+        },
+        {
+            id: "N040",
+            label: "Linga_ashtakam",
+            description: "Linga_ashtakam",
+            keywords: "Linga_ashtakam",
+            file: categoryFolders.N + "Linga_ashtakam.pdf",
+        },
     ],
     O:
     [

@@ -693,15 +693,18 @@ fonts/
 configuration_doc.xlsx
 convert_text_to_pdf.py
 create_jscpy.py
-Dakshinaamoorthy_stotram_5_versions.pdf
-Dakshinamoorthy_ashtakam_3_versions.pdf
 directory_listing.py
 directory_listing.txt
 docs.js
 docs_all.js
 index.txt
+Kailaasa_darshanam_5_versions.pdf
+Linga_ashtakam.pdf
+Shiva_panchaakshara_stotram.txt
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
+temp copy 2.txt
+temp copy 3.txt
 temp copy 4.txt
 temp copy 5.txt
-temp copy.txt
+temp copy 6.txt
 temp.txt
