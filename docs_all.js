@@ -1186,6 +1186,34 @@ const documents =
             keywords: "Linga_ashtakam",
             file: categoryFolders.N + "Linga_ashtakam.pdf",
         },
+        {
+            id: "N041",
+            label: "Chandrashekhara_ashtakam",
+            description: "Chandrashekhara_ashtakam",
+            keywords: "Chandrashekhara_ashtakam",
+            file: categoryFolders.N + "Chandrashekhara_ashtakam.pdf",
+        },
+        {
+            id: "N042",
+            label: "Shiva_panchaakshara_nakshatramaalaa_stotram",
+            description: "Shiva_panchaakshara_nakshatramaalaa_stotram",
+            keywords: "Shiva_panchaakshara_nakshatramaalaa_stotram",
+            file: categoryFolders.N + "Shiva_panchaakshara_nakshatramaalaa_stotram.pdf",
+        },
+        {
+            id: "N043",
+            label: "Vaidyanatha_ashtakam",
+            description: "Vaidyanatha_ashtakam",
+            keywords: "Vaidyanatha_ashtakam",
+            file: categoryFolders.N + "Vaidyanatha_ashtakam.pdf",
+        },
+        {
+            id: "N044",
+            label: "Vishwanatha_ashtakam",
+            description: "Vishwanatha_ashtakam",
+            keywords: "Vishwanatha_ashtakam",
+            file: categoryFolders.N + "Vishwanatha_ashtakam.pdf",
+        },
     ],
     O:
     [

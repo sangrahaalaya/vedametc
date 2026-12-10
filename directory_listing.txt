@@ -179,6 +179,8 @@ Category N folder Om Namah Shivaaya/
     Dakshinamoorthy_ashtakam_3_versions.pdf
     Eshwara_proktham_ashta_shashti_naama_shiva_stotram.pdf
     Gauri_krutaa_ambikesha_shiva_stuti.pdf
+    Kailaasa_darshanam_5_versions.pdf
+    Linga_ashtakam.pdf
     Maheshwaraproktha_Ujjayini_Mahaakaalamahima.pdf
     Omkaareshwara_maahaatmyam.pdf
     Rubhu_proktha_Aanandarupatva_nirupanam.pdf
@@ -690,6 +692,7 @@ fonts/
     NotoSansTamil-Regular.ttf
     NotoSansTelugu-Regular.ttf
 .DS_Store
+Chandrashekhara_ashtakam.pdf
 configuration_doc.xlsx
 convert_text_to_pdf.py
 create_jscpy.py
@@ -698,13 +701,10 @@ directory_listing.txt
 docs.js
 docs_all.js
 index.txt
-Kailaasa_darshanam_5_versions.pdf
-Linga_ashtakam.pdf
-Shiva_panchaakshara_stotram.txt
+Shiva_panchaakshara_nakshatramaalaa_stotram.pdf
 Sri_Rudram_Namakam_Chamakam_English_Telugu.InlineMeanings.pdf
-temp copy 2.txt
-temp copy 3.txt
-temp copy 4.txt
 temp copy 5.txt
 temp copy 6.txt
 temp.txt
+Vaidyanatha_ashtakam.pdf
+Vishwanatha_ashtakam.pdf
